@@ -1,0 +1,8 @@
+{
+  "name": "Remix Familiada LED",
+  "description": "Game kuis survei klasik bergaya papan LED dot-matrix kuning dengan mode Opening, Gameplay, dan Fast Money.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
